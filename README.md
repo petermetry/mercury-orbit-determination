@@ -37,11 +37,15 @@ The position is known to 3 and 6 cm and GM to one part in 10⁸. The reflectivit
 
 The forces are the point-mass gravity of Mercury and solar radiation pressure along the fixed direction from the Sun to Mercury:
 
-$$\ddot{\mathbf r} = -\frac{GM}{r^3}\,\mathbf r + \frac{\Phi}{c}\left(\frac{1\ \mathrm{AU}}{d}\right)^2 \frac{A}{m}\,(1+C_s)\,\hat{\mathbf s}$$
+```math
+\ddot{\mathbf r} = -\frac{GM}{r^3}\,\mathbf r + \frac{\Phi}{c}\left(\frac{1\ \mathrm{AU}}{d}\right)^2 \frac{A}{m}\,(1+C_s)\,\hat{\mathbf s}
+```
 
 The 6 x 6 state transition matrix is integrated together with the orbit (`ode113`, tolerance 1e-13) and carries the partials of every observation back to t = 0. Each iteration solves the normal equations with the a priori values as extra observations:
 
-$$\Delta\mathbf x = \Big(P_0^{-1} + \sum_i H_i^\top R^{-1} H_i\Big)^{-1}\Big(P_0^{-1}(\mathbf x_0-\mathbf x) + \sum_i H_i^\top R^{-1}\mathbf e_i\Big), \qquad H_i = \tilde H_i\,\Phi(t_i, 0)$$
+```math
+\Delta\mathbf x = \Big(P_0^{-1} + \sum_i H_i^\top R^{-1} H_i\Big)^{-1}\Big(P_0^{-1}(\mathbf x_0-\mathbf x) + \sum_i H_i^\top R^{-1}\mathbf e_i\Big), \qquad H_i = \tilde H_i\,\Phi(t_i, 0)
+```
 
 It stops when no component moves by more than 1 % of its uncertainty, which takes three iterations.
 
@@ -52,7 +56,7 @@ main                         % tables, plots and results/
 run('tests/run_tests.m')
 ```
 
-Both run in a few seconds, in MATLAB or GNU Octave. The figures and animations are drawn from `results/` in Python:
+Both run in a few seconds, in MATLAB or GNU Octave. GitHub runs them in MATLAB at every push. The figures and animations are drawn from `results/` in Python:
 
 ```bash
 pip install -r graphics/requirements.txt
