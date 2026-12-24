@@ -1,0 +1,23 @@
+222 pairs of range and range-rate, t = 1020 to 16200 s
+
+iteration   rms range [km]   rms range-rate [km/s]   largest change / sigma
+     1         5.5535e+00            2.9021e-03                4.92e+03
+     2         9.6023e-03            5.2522e-06                6.12e+02
+     3         1.0623e-04            1.9585e-08                1.73e-03
+
+state at t = 0         a priori           estimate        sigma   range only    rate only
+x [km]             -2840.980000    -2841.118407846     2.68e-05     2.03e-04     2.73e-05
+y [km]               761.220000      761.275445481     5.89e-05     4.59e-04     5.97e-05
+vx [km/s]             -0.853853       -0.853849779     4.31e-08     2.87e-07     4.38e-08
+vy [km/s]             -2.802925       -2.802937314     2.14e-08     1.16e-07     2.22e-08
+GM [km^3/s^2]      22032.550000    22031.779873295     2.43e-04     2.11e-03     2.47e-04
+Cs [-]                 0.083000        0.095411023     7.82e-03     9.90e-03     7.88e-03
+
+semi-major axis 3445.0 km, period 142.7 min, altitude 488 to 1522 km
+altitude uncertainty (1 sigma): 1.8 to 2.9 cm
+altitude change if sunlight stops in the shadow: -0.87 to 0.70 m
+gap in the data: 7620 to 9600 s (33 min)
+Mercury hides the spacecraft from Earth from 7661 to 9556 s
+
+residuals with sunlight all the time:  0.106 m, 0.0196 mm/s
+residuals with eclipses in the model:  0.339 m, 0.1302 mm/s
